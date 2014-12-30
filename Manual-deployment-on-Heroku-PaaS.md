@@ -43,9 +43,9 @@ Git remote heroku added
 Configure the app:
 
 ```
-$ heroku config:set STATICD_WILDCARD_DOMAIN=[YOUR_DOMAIN.TLD]
+$ heroku config:set STATICD_DOMAIN=[YOUR_DOMAIN.TLD]
 Setting config vars and restarting staticd-testing... done, v3
-STATICD_WILDCARD_DOMAIN: staticd-testing.yuweb.fr
+STATICD_DOMAIN: [YOUR_DOMAIN.TLD]
 ```
 
 ```
@@ -69,21 +69,21 @@ STATICD_SECRET_KEY: jUg6PBaFDqXW3s6b22CskrCATTJo1wK2
 Configure the datastore:
 
 ```
-$ heroku config:set DATASTORE_URL=s3://[YOUR_S3_BUCKET]
+$ heroku config:set S3_URL=s3://[YOUR_S3_BUCKET]
 Setting config vars and restarting staticd-testing... done, v7
-DATASTORE_URL: s3://xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+DATASTORE_URL: s3://[YOUR_S3_BUCKET]
 ```
 
 ```
 $ heroku config:set AWS_ACCESS_KEY_ID=[YOUR_AWS_ACCESS_KEY_ID]
 Setting config vars and restarting staticd-testing... done, v8
-AWS_ACCESS_KEY_ID: xxxxxxxxxxxxxxxxxxxx
+AWS_ACCESS_KEY_ID: [YOUR_AWS_ACCESS_KEY_ID]
 ```
 
 ```
 $ heroku config:set AWS_SECRET_ACCESS_KEY=[YOUR_AWS_SECRET_ACCESS_KEY]
 Setting config vars and restarting staticd-testing... done, v9
-AWS_SECRET_ACCESS_KEY: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AWS_SECRET_ACCESS_KEY: [YOUR_AWS_SECRET_ACCESS_KEY]
 ```
 
 The database is configured by the Heroku Postgres addon:
@@ -102,12 +102,12 @@ Use `heroku addons:docs heroku-postgresql` to view documentation.
 
 ```
 $ heroku domains:add [YOUR_DOMAIN.TLD]
-Adding staticd-testing.yuweb.fr to staticd-testing... done
+Adding [YOUR_DOMAIN.TLD] to staticd-testing... done
 ```
 
 ```
 $ heroku domains:add *.[YOUR_DOMAIN.TLD]
-Adding *.staticd-testing.yuweb.fr to staticd-testing... done
+Adding *.[YOUR_DOMAIN.TLD] to staticd-testing... done
 ```
 
 ## Deploying
