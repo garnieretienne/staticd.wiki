@@ -69,7 +69,7 @@ STATICD_SECRET_KEY: jUg6PBaFDqXW3s6b22CskrCATTJo1wK2
 Configure the datastore:
 
 ```
-$ heroku config:set S3_URL=s3://[YOUR_S3_BUCKET]
+$ heroku config:set DATASTORE_URL=s3://[YOUR_S3_BUCKET]
 Setting config vars and restarting staticd-testing... done, v7
 DATASTORE_URL: s3://[YOUR_S3_BUCKET]
 ```
