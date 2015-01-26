@@ -211,7 +211,7 @@ To https://git.heroku.com/staticd-testing.git
 
 ## Finish the setup
 
-Finish the setup visiting the `http://[YOUR_DOMAIN.TLD]/api/welcome` page with
+Finish the setup visiting the `http://[YOUR_DOMAIN.TLD]/api/v1/welcome` page with
 your browser. 
 
 **Don't forget clicking the "I'm done!" button to hide the
